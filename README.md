@@ -67,6 +67,8 @@ To build and flash this project, you will need:
 
 The LEDC PWM resolution is set to 8-bit (0-255) to comfortably support the 1000 Hz frequency requirement without causing internal clock division errors (`div_param=0`).
 
+---
+
 ## 🧠 Concepts Demonstrated
 
 * **GPIO Interfacing**: Configuring digital inputs with internal pull-up resistors to read button states safely without floating pins.
