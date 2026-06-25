@@ -1,0 +1,11 @@
+# ESP-IDF Build & Configuuration (CRITICAL FOR SAFETY)
+
+build/
+sdkconfig
+
+# VS Code local settings
+.vscode/
+
+# Standard OS files
+.DS_Store
+Thumbs.db
